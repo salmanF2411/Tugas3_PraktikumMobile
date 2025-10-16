@@ -162,9 +162,7 @@ class _BMIScreenState extends State<BMIScreen> {
                 SizedBox(width: 10),
                 ElevatedButton(
                   onPressed: _reset,
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.black,
-                  ),
+                  style: ElevatedButton.styleFrom(backgroundColor: Colors.red),
                   child: Text('Reset', style: TextStyle(color: Colors.white)),
                 ),
               ],
